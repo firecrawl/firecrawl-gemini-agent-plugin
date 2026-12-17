@@ -2,6 +2,11 @@
 
 Versions of the Firecrawl plugin for Gemini, newest first. Versions follow [Semantic Versioning](https://semver.org).
 
+## 3.1.0
+
+- `firecrawl-property-listings`: the first step is complete again; it had been cut off mid-sentence.
+- The `firecrawl` skill's document parsing reference no longer asks the agent to run an upload command returned by the server; the file is uploaded through the host's own file-transfer capability.
+
 ## 3.0.0
 
 First release from this repository, which now holds Firecrawl's skills for Gemini and Gemini agent.
