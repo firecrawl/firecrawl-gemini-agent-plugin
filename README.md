@@ -8,7 +8,7 @@ Firecrawl is knowledge infrastructure to make your agents smarter. This plugin g
 
 - `.gemini-plugin/plugin.json`: the plugin manifest
 - `.mcp.json`: the hosted Firecrawl MCP server at `https://mcp.firecrawl.dev/v2/mcp-oauth`
-- `skills/firecrawl`: routes each request to the right Firecrawl tool (search, scrape, Alexandria data providers, people and company search and enrichment, agent, map and crawl, interact, parse, monitors, developer, paper and US government search), with a reference per operation
+- `skills/firecrawl-guide`: routes each request to the right Firecrawl tool (search, scrape, Alexandria data providers, people and company search and enrichment, agent, map and crawl, interact, parse, monitors, developer, paper and US government search), with a reference per operation
 - `skills/firecrawl-deep-research`: cited, multi-source investigations and comparisons
 - Workflow skills, one folder each under `skills/`:
 

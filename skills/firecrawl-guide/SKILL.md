@@ -1,5 +1,5 @@
 ---
-name: firecrawl
+name: firecrawl-guide
 description: Searches the web and reads pages through Firecrawl, returning current facts, listings, page content, documents, papers, structured records from Firecrawl Alexandria data providers and tracked website changes, each with its source. Finds sources with firecrawl_search and reads a supplied or discovered URL with firecrawl_scrape. Use when the user asks to "search the web for", "read this URL", "find the latest on", "look this up", "pull the data from this page" or "watch this page for changes", or when a request needs external sources or current facts even if Firecrawl is not named. Don't use for questions fully answered by supplied material or stable general knowledge, or when the user rules out browsing or names another source or tool.
 ---
 
