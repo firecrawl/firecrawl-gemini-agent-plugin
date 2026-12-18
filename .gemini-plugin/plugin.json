@@ -1,7 +1,7 @@
 {
   "name": "firecrawl",
   "displayName": "Firecrawl",
-  "version": "3.1.0",
+  "version": "3.2.0",
   "description": "Search the web and get answers from the source. Ask about a company, a person, a law, an election, a research paper or a stock, and Firecrawl finds the provider that has it in Firecrawl Alexandria, its library of data sources, and shows where the answer came from. For everything else, it searches and reads the live web.",
   "author": {
     "name": "Firecrawl",
@@ -21,7 +21,6 @@
     "mcp"
   ],
   "skills": [
-    "./skills/firecrawl/SKILL.md",
     "./skills/firecrawl-brand-identity/SKILL.md",
     "./skills/firecrawl-business-contact-research/SKILL.md",
     "./skills/firecrawl-coupon-codes/SKILL.md",
@@ -31,6 +30,7 @@
     "./skills/firecrawl-fantasy-sports/SKILL.md",
     "./skills/firecrawl-find-leads/SKILL.md",
     "./skills/firecrawl-flights-and-hotels/SKILL.md",
+    "./skills/firecrawl-guide/SKILL.md",
     "./skills/firecrawl-job-postings/SKILL.md",
     "./skills/firecrawl-local-businesses/SKILL.md",
     "./skills/firecrawl-markets-and-filings/SKILL.md",

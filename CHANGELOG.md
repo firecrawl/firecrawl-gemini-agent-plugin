@@ -2,6 +2,10 @@
 
 Versions of the Firecrawl plugin for Gemini, newest first. Versions follow [Semantic Versioning](https://semver.org).
 
+## 3.2.0
+
+- Renamed the `firecrawl` skill to `firecrawl-guide` so it does not collide with the built-in Firecrawl connector skill in Gemini Enterprise.
+
 ## 3.1.0
 
 - `firecrawl-property-listings`: the first step is complete again; it had been cut off mid-sentence.
