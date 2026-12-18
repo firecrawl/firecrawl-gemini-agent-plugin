@@ -2,6 +2,10 @@
 
 Versions of the Firecrawl plugin for Gemini, newest first. Versions follow [Semantic Versioning](https://semver.org).
 
+## 3.3.0
+
+- Group independent web requests with Batch tools when available. Keep individual calls as a fallback during rollout.
+
 ## 3.2.0
 
 - Renamed the `firecrawl` skill to `firecrawl-guide` so it does not collide with the built-in Firecrawl connector skill in Gemini Enterprise.
